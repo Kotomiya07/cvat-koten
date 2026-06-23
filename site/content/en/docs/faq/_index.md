@@ -119,7 +119,7 @@ Follow this {{< ilink "/docs/administration/community/basics/installation#window
 
 ## I do not have the Analytics tab on the header section. How can I add analytics
 
-You should build CVAT images with ['Analytics' component](https://github.com/cvat-ai/cvat/tree/develop/components/analytics).
+You should build CVAT images with ['Analytics' component](https://github.com/Kotomiya07/cvat-koten/tree/develop/components/analytics).
 
 ## How to upload annotations to an entire task from UI when there are multiple jobs in the task
 

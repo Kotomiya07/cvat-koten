@@ -4,6 +4,7 @@
 
 import React from 'react';
 import { useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Form from 'antd/lib/form';
 import Button from 'antd/lib/button';
 import { LockOutlined } from '@ant-design/icons';
@@ -24,6 +25,7 @@ interface Props {
 }
 
 function ResetPasswordConfirmFormComponent({ fetching, onSubmit }: Props): JSX.Element {
+    const { t } = useTranslation();
     const location = useLocation();
     return (
         <Form
@@ -62,7 +64,7 @@ function ResetPasswordConfirmFormComponent({ fetching, onSubmit }: Props): JSX.E
                     {
                         required: true,
                         message: 'Please confirm your new password!',
-                    }, validateConfirmation('newPassword1'),
+                    }, validateConfirmation('newPassword1', t),
                 ]}
             >
                 <Input.Password

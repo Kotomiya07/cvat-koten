@@ -147,7 +147,7 @@ The manifest file is optional.
 To prepare the manifest file, do the following:
 
 1. Go to [**AWS CLI**](https://aws.amazon.com/cli/) and run
-   [script for prepare manifest file](https://github.com/cvat-ai/cvat/tree/develop/utils/dataset_manifest).
+   [script for prepare manifest file](https://github.com/Kotomiya07/cvat-koten/tree/develop/utils/dataset_manifest).
 1. Perform the installation, following the [**aws-shell manual**](https://github.com/awslabs/aws-shell),
    <br>You can configure credentials by running `aws configure`.
    <br>You will need to enter `Access Key ID` and `Secret Access Key` as well as the region.

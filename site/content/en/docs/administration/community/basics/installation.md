@@ -62,12 +62,12 @@ For access from China, read [sources for users from China](#sources-for-users-fr
   that and check if `docker` group is in its output.
 
 - Clone _CVAT_ source code from the
-  [GitHub repository](https://github.com/cvat-ai/cvat) with Git.
+  [GitHub repository](https://github.com/Kotomiya07/cvat-koten) with Git.
 
   Following command will clone the latest develop branch:
 
   ```shell
-  git clone https://github.com/cvat-ai/cvat
+  git clone https://github.com/Kotomiya07/cvat-koten
   cd cvat
   ```
 
@@ -152,12 +152,12 @@ For access from China, read [sources for users from China](#sources-for-users-fr
 - Go to windows menu, find the Linux distribution you installed and run it. You should see a terminal window.
 
 - Clone _CVAT_ source code from the
-  [GitHub repository](https://github.com/cvat-ai/cvat).
+  [GitHub repository](https://github.com/Kotomiya07/cvat-koten).
 
   The following command will clone the latest develop branch:
 
   ```shell
-  git clone https://github.com/cvat-ai/cvat
+  git clone https://github.com/Kotomiya07/cvat-koten
   cd cvat
   ```
 
@@ -237,12 +237,12 @@ For access from China, read [sources for users from China](#sources-for-users-fr
   launch Spotlight and type "Terminal," then double-click the search result.
 
 - Clone _CVAT_ source code from the
-  [GitHub repository](https://github.com/cvat-ai/cvat) with Git.
+  [GitHub repository](https://github.com/Kotomiya07/cvat-koten) with Git.
 
   The following command will clone the latest develop branch:
 
   ```shell
-  git clone https://github.com/cvat-ai/cvat
+  git clone https://github.com/Kotomiya07/cvat-koten
   cd cvat
   ```
 
@@ -303,19 +303,19 @@ For access from China, read [sources for users from China](#sources-for-users-fr
      Follow instructions from [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
 2. Clone _CVAT_ source code from the
-   [GitHub repository](https://github.com/cvat-ai/cvat).
+   [GitHub repository](https://github.com/Kotomiya07/cvat-koten).
 
    The command below will clone the default branch (develop):
 
    ```shell
-   git clone https://github.com/cvat-ai/cvat
+   git clone https://github.com/Kotomiya07/cvat-koten
    cd cvat
    ```
 
    To clone specific tag, e.g. v2.1.0:
 
    ```shell
-   git clone -b v2.1.0 https://github.com/cvat-ai/cvat
+   git clone -b v2.1.0 https://github.com/Kotomiya07/cvat-koten
    cd cvat
    ```
 
@@ -324,7 +324,7 @@ For access from China, read [sources for users from China](#sources-for-users-fr
 To download latest develop branch:
 
 ```shell
-wget https://github.com/cvat-ai/cvat/archive/refs/heads/develop.zip
+wget https://github.com/Kotomiya07/cvat-koten/archive/refs/heads/develop.zip
 unzip develop.zip && mv cvat-develop cvat
 cd cvat
 ```
@@ -332,7 +332,7 @@ cd cvat
 To download specific tag:
 
 ```shell
-wget https://github.com/cvat-ai/cvat/archive/refs/tags/v1.7.0.zip
+wget https://github.com/Kotomiya07/cvat-koten/archive/refs/tags/v1.7.0.zip
 unzip v1.7.0.zip && mv cvat-1.7.0 cvat
 cd cvat
 ```
@@ -342,7 +342,7 @@ cd cvat
 To download the latest develop branch:
 
 ```shell
-curl -LO https://github.com/cvat-ai/cvat/archive/refs/heads/develop.zip
+curl -LO https://github.com/Kotomiya07/cvat-koten/archive/refs/heads/develop.zip
 unzip develop.zip && mv cvat-develop cvat
 cd cvat
 ```
@@ -350,7 +350,7 @@ cd cvat
 To download specific tag:
 
 ```shell
-curl -LO https://github.com/cvat-ai/cvat/archive/refs/tags/v1.7.0.zip
+curl -LO https://github.com/Kotomiya07/cvat-koten/archive/refs/tags/v1.7.0.zip
 unzip v1.7.0.zip && mv cvat-1.7.0 cvat
 cd cvat
 ```
@@ -502,7 +502,7 @@ your cloud storage as a FUSE and use it later as a share.
 
 You can enable email verification for newly registered users.
 Specify these options in the
-[settings file](https://github.com/cvat-ai/cvat/blob/develop/cvat/settings/base.py) to configure Django allauth
+[settings file](https://github.com/Kotomiya07/cvat-koten/blob/develop/cvat/settings/base.py) to configure Django allauth
 to enable email verification (ACCOUNT_EMAIL_VERIFICATION = 'mandatory').
 Access is denied until the user's email address is verified.
 

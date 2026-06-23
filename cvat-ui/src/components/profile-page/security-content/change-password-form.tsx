@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT
 
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 import Form from 'antd/lib/form';
 import { LockOutlined } from '@ant-design/icons';
@@ -19,6 +20,7 @@ interface Props {
 }
 
 function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element {
+    const { t } = useTranslation();
     return (
         <Form onFinish={onSubmit} className='cvat-change-password-form'>
             <Form.Item
@@ -65,7 +67,7 @@ function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element
                         required: true,
                         message: 'Please confirm your new password!',
                     },
-                    validateConfirmation('newPassword1'),
+                    validateConfirmation('newPassword1', t),
                 ]}
             >
                 <Input.Password

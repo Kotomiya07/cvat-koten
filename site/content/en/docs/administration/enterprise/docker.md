@@ -171,7 +171,7 @@ config file (Note: the current file will be overwritten):
 1. Clone CVAT repo
 
    ```bash
-   git clone https://github.com/cvat-ai/cvat.git && cd cvat
+   git clone https://github.com/Kotomiya07/cvat-koten.git && cd cvat
    ```
 
 1. Place the `docker-compose.enterprise.yml` configuration file that you should receive from CVAT team.

@@ -471,7 +471,7 @@ Example `ping` event payload:
 You can create and manage webhooks via API calls.
 Refer to the [Swagger API documentation](https://app.cvat.ai/api/docs) for details.
 
-For implementation examples, check the [REST API tests](https://github.com/cvat-ai/cvat/blob/develop/tests/python/rest_api/test_webhooks.py).
+For implementation examples, check the [REST API tests](https://github.com/Kotomiya07/cvat-koten/blob/develop/tests/python/rest_api/test_webhooks.py).
 
 ## Example: setting up email alerts via webhooks
 

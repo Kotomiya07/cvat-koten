@@ -86,7 +86,7 @@ The easiest way to deploy SAM2 with pre-built images from Docker Hub.
 
 1. Clone the CVAT repository and navigate to the SAM2 agent directory:
    ```sh
-   git clone https://github.com/cvat-ai/cvat.git
+   git clone https://github.com/Kotomiya07/cvat-koten.git
    cd cvat/ai-models/agents_deployment/sam2
    ```
 

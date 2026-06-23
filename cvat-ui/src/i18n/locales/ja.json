@@ -1,0 +1,108 @@
+{
+  "header": {
+    "projects": "プロジェクト",
+    "tasks": "タスク",
+    "jobs": "ジョブ",
+    "cloudStorages": "クラウドストレージ",
+    "requests": "リクエスト",
+    "models": "モデル",
+    "analytics": "アナリティクス",
+    "openRepository": "リポジトリを開く",
+    "openGuide": "ガイドを開く"
+  },
+  "userMenu": {
+    "adminPage": "管理ページ",
+    "profile": "プロフィール",
+    "organization": "組織",
+    "settings": "設定",
+    "about": "バージョン情報",
+    "logout": "ログアウト",
+    "invitations": "招待",
+    "create": "作成",
+    "switchOrganization": "組織を切り替え",
+    "personalWorkspace": "個人ワークスペース"
+  },
+  "about": {
+    "serverVersion": "サーバーバージョン:",
+    "uiVersion": "UIバージョン:",
+    "whatsNew": "新着情報",
+    "mitLicense": "MITライセンス",
+    "findUsOnDiscord": "Discordで見つける"
+  },
+  "login": {
+    "title": "サインイン",
+    "emailOrUsername": "メールアドレスまたはユーザー名",
+    "password": "パスワード",
+    "next": "次へ",
+    "forgotPassword": "パスワードをお忘れですか？",
+    "newUser": "新規ユーザー？",
+    "createAccount": "アカウントを作成",
+    "pleaseSpecifyPassword": "パスワードを入力してください"
+  },
+  "register": {
+    "title": "アカウント作成",
+    "firstName": "名",
+    "lastName": "姓",
+    "email": "メールアドレス",
+    "username": "ユーザー名",
+    "password": "パスワード",
+    "createAccount": "アカウントを作成",
+    "pleaseInputPassword": "パスワードを入力してください！",
+    "passwordsInconsistent": "入力した2つのパスワードが一致しません！",
+    "mustAcceptAgreement": "続行するには {{agreement}} に同意する必要があります！",
+    "mustAcceptToContinue": "続行するには同意する必要があります！"
+  },
+  "emptyList": {
+    "noResultsFound": "検索結果が見つかりませんでした...",
+    "noTasksCreated": "タスクがまだ作成されていません...",
+    "noProjectsCreated": "プロジェクトがまだ作成されていません...",
+    "noJobsCreated": "ジョブがまだ作成されていません...",
+    "noCloudStoragesCreated": "クラウドストレージがまだ作成されていません...",
+    "noModelsCreated": "モデルがまだ作成されていません...",
+    "getStarted": "アノテーションプロジェクトを始めるには",
+    "createNewTask": "新しいタスクを作成",
+    "createNewProject": "新しいプロジェクトを作成",
+    "createNewOne": "新しく作成する",
+    "orTryTo": " またはお試しください "
+  },
+  "languageSwitcher": {
+    "label": "言語",
+    "en": "English",
+    "ja": "日本語"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "create": "作成",
+    "ok": "OK",
+    "yes": "はい",
+    "no": "いいえ",
+    "loading": "読み込み中...",
+    "search": "検索",
+    "submit": "送信",
+    "close": "閉じる",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "reset": "リセット",
+    "apply": "適用",
+    "update": "更新",
+    "name": "名前",
+    "description": "説明",
+    "status": "ステータス",
+    "actions": "操作",
+    "type": "種別",
+    "size": "サイズ",
+    "date": "日付",
+    "owner": "オーナー",
+    "assignee": "担当者"
+  },
+  "shortcuts": {
+    "showShortcuts": "ショートカットを表示",
+    "openHideShortcutsList": "利用可能なショートカット一覧を開く/閉じる",
+    "showSettings": "設定を表示",
+    "openHideSettingsDialog": "設定ダイアログを開く/閉じる"
+  }
+}
