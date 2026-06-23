@@ -1,0 +1,67 @@
+[workspace]
+name = "cvat"
+version = "0.1.0"
+description = "Local development environment for CVAT"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "osx-64", "linux-64", "linux-aarch64"]
+
+[activation.env]
+DATUMARO_HEADLESS = "1"
+PIP_DISABLE_PIP_VERSION_CHECK = "1"
+DOCKER_BUILDKIT = "1"
+COMPOSE_DOCKER_CLI_BUILD = "1"
+COREPACK_ENABLE_DOWNLOAD_PROMPT = "0"
+
+[dependencies]
+python = "3.12.*"
+uv = ">=0.8.0"
+setuptools = ">=77"
+nodejs = ">=20,<21"
+git = "*"
+curl = "*"
+pkg-config = "*"
+make = "*"
+c-compiler = "*"
+cxx-compiler = "*"
+rust = "*"
+go = "*"
+docker-cli = "*"
+ffmpeg = "*"
+openh264 = "*"
+poppler = "*"
+p7zip = "*"
+unrar = "*"
+hdf5 = "*"
+openldap = "*"
+cyrus-sasl = "*"
+libxml2 = "*"
+libxslt = "*"
+xmlsec = "*"
+libjpeg-turbo = "*"
+libpng = "*"
+libtiff = "*"
+zlib = "*"
+docker-compose = ">=5.1.4,<6"
+
+[tasks]
+sync-backend = { cmd = "uv pip install --system -r cvat/requirements/development.txt -r dev/requirements.txt" }
+sync-test = { cmd = "uv pip install --system -r tests/python/requirements.txt" }
+sync-docs = { cmd = "uv pip install --system -r site/requirements.txt" }
+generate-sdk = { cmd = "sh cvat-sdk/gen/generate.sh" }
+sync-cli = { depends-on = ["generate-sdk"], cmd = "uv pip install --system --no-build-isolation -e cvat-sdk -e cvat-cli" }
+sync-yarn = { cmd = "corepack enable && corepack prepare yarn@4.9.2 --activate && yarn install" }
+sync-all = { depends-on = ["sync-backend", "sync-test", "sync-docs", "sync-cli", "sync-yarn"] }
+
+dev-services-up = { cmd = "/run/current-system/sw/bin/docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build cvat_opa cvat_db cvat_redis_inmem cvat_redis_ondisk cvat_server" }
+dev-services-down = { cmd = "/run/current-system/sw/bin/docker compose -f docker-compose.yml -f docker-compose.dev.yml down" }
+wait-postgres = { depends-on = ["dev-services-up"], cmd = "python dev/wait_for_tcp.py 127.0.0.1 5432 --timeout 120" }
+init-backend = { depends-on = ["wait-postgres"], cmd = "python manage.py migrate && python manage.py migrateredis && python manage.py collectstatic --noinput && python manage.py syncperiodicjobs" }
+create-superuser = { depends-on = ["init-backend"], cmd = "python manage.py createsuperuser" }
+
+check-python = { cmd = "python --version && python -m django --version" }
+check-format = { cmd = "black --check . && isort --check-only ." }
+check-python-tests = { cmd = "pytest tests/python" }
+check-typescript = { cmd = "yarn run type-check" }
+runserver = { depends-on = ["init-backend"], cmd = "python manage.py runserver 0.0.0.0:8080" }
+run-ui = { cmd = "yarn workspace cvat-ui start --env API_URL=http://localhost:8080" }
+dev = { depends-on = ["init-backend"], cmd = "bash -c 'python manage.py runserver 0.0.0.0:8080 & cd cvat-ui && npx webpack serve --env API_URL=http://localhost:8080 --config ./webpack.config.js --mode=development'" }

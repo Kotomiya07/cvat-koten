@@ -106,6 +106,62 @@ take our free course – [CVAT Academy](https://www.cvat.ai/resources/academy).
 
 _For alternative deployments (AWS, Kubernetes, external PostgreSQL, backups, upgrades), see the [Deployment Guides](https://docs.cvat.ai/docs/administration/community/advanced/)._
 
+### Local development with Pixi
+
+The repository also includes a `pixi.toml` for local development. Docker Compose is still the
+recommended way to run the full CVAT stack, but Pixi can prepare a reproducible shell with Python
+3.12, Node.js, native build libraries, FFmpeg, Poppler, and other tools used by the backend and
+frontend development workflows.
+
+Install [Pixi](https://pixi.sh/latest/), then run:
+
+```bash
+pixi run sync-backend
+pixi run sync-cli
+pixi run sync-yarn
+```
+
+`sync-cli` runs the existing Docker-based SDK generator before installing `cvat-sdk` and `cvat-cli`
+in editable mode, so Docker must be available when working on the SDK or CLI.
+`sync-yarn` installs the frontend workspace dependencies and needs several GiB of free disk space.
+
+For a broader development environment, including Python test and site documentation dependencies:
+
+```bash
+pixi run sync-all
+```
+
+Common checks can then be run through Pixi:
+
+```bash
+pixi run check-format
+pixi run check-python
+pixi run check-typescript
+```
+
+To run the local Django development server, start it through Pixi:
+
+```bash
+pixi run runserver
+```
+
+This starts the Docker Compose services required by local development, waits for PostgreSQL, applies
+database and Redis migrations, collects static files, and then runs Django on
+`http://localhost:8080`. Create an admin user separately when needed:
+
+```bash
+pixi run create-superuser
+```
+
+Stop the local dependency services with:
+
+```bash
+pixi run dev-services-down
+```
+
+The Pixi tasks install Python packages from the existing pinned requirement files with `uv`, so the
+generated files in `cvat/requirements/` remain the source of truth for backend dependencies.
+
 ## Key Capabilities
 
 - **[Manual & Auto-labeling](https://docs.cvat.ai/docs/annotation/manual-annotation/):** Annotate images, videos, and
