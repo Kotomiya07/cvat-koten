@@ -77,7 +77,7 @@ For a fully managed setup, annotation services, or enterprise features, see
 Clone the repository and launch the services.
 
 ```bash
-git clone https://github.com/cvat-ai/cvat
+git clone https://github.com/Kotomiya07/cvat-koten
 cd cvat
 
 # Optional: set your IP or domain
@@ -112,6 +112,13 @@ The repository also includes a `pixi.toml` for local development. Docker Compose
 recommended way to run the full CVAT stack, but Pixi can prepare a reproducible shell with Python
 3.12, Node.js, native build libraries, FFmpeg, Poppler, and other tools used by the backend and
 frontend development workflows.
+
+> **Disk space:** A full Pixi development environment requires approximately **7–8 GB** of free
+> disk space. The `.pixi/` environment is ~3.3 GB (Python, Node.js, Rust toolchain, FFmpeg, and
+> native libraries). The Docker images pulled by `dev-services-up` add ~3.1 GB (`cvat/server:dev`
+> ~2.2 GB, PostgreSQL ~400 MB, Kvrocks ~260 MB, OPA ~110 MB, Redis ~60 MB). Running `sync-yarn`
+> for frontend work adds another ~1 GB of `node_modules/`. If you only need the backend, skip
+> `sync-yarn` to save ~1 GB.
 
 Install [Pixi](https://pixi.sh/latest/), then run:
 
@@ -208,15 +215,15 @@ covering detection, segmentation, pose estimation, and tracking:
 
 | Model | Framework | Type |
 | --- | --- | --- |
-| [Segment Anything (SAM)](https://github.com/cvat-ai/cvat/tree/develop/serverless/pytorch/facebookresearch/sam/nuclio) | PyTorch | Interactor |
-| [Inside-Outside Guidance (IOG)](https://github.com/cvat-ai/cvat/tree/develop/serverless/pytorch/shiyinzhang/iog/nuclio) | PyTorch | Interactor |
-| [RetinaNet R101](https://github.com/cvat-ai/cvat/tree/develop/serverless/pytorch/facebookresearch/detectron2/retinanet_r101/nuclio) | PyTorch | Detector |
-| [HRNet32 Whole Body Pose](https://github.com/cvat-ai/cvat/tree/develop/serverless/pytorch/mmpose/hrnet32/nuclio) | PyTorch | Pose Estimation |
-| [TransT](https://github.com/cvat-ai/cvat/tree/develop/serverless/pytorch/dschoerk/transt/nuclio) | PyTorch | Tracker |
-| [YOLO v7](https://github.com/cvat-ai/cvat/tree/develop/serverless/onnx/WongKinYiu/yolov7/nuclio) | ONNX | Detector |
-| [Mask RCNN Inception ResNet v2](https://github.com/cvat-ai/cvat/tree/develop/serverless/openvino/omz/public/mask_rcnn_inception_resnet_v2_atrous_coco/nuclio) | OpenVINO | Detector |
-| [Face Detection 0205](https://github.com/cvat-ai/cvat/tree/develop/serverless/openvino/omz/intel/face-detection-0205/nuclio) | OpenVINO | Detector |
-| [Faster RCNN Inception v2](https://github.com/cvat-ai/cvat/tree/develop/serverless/tensorflow/faster_rcnn_inception_v2_coco/nuclio) | TensorFlow | Detector |
+| [Segment Anything (SAM)](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/pytorch/facebookresearch/sam/nuclio) | PyTorch | Interactor |
+| [Inside-Outside Guidance (IOG)](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/pytorch/shiyinzhang/iog/nuclio) | PyTorch | Interactor |
+| [RetinaNet R101](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/pytorch/facebookresearch/detectron2/retinanet_r101/nuclio) | PyTorch | Detector |
+| [HRNet32 Whole Body Pose](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/pytorch/mmpose/hrnet32/nuclio) | PyTorch | Pose Estimation |
+| [TransT](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/pytorch/dschoerk/transt/nuclio) | PyTorch | Tracker |
+| [YOLO v7](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/onnx/WongKinYiu/yolov7/nuclio) | ONNX | Detector |
+| [Mask RCNN Inception ResNet v2](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/openvino/omz/public/mask_rcnn_inception_resnet_v2_atrous_coco/nuclio) | OpenVINO | Detector |
+| [Face Detection 0205](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/openvino/omz/intel/face-detection-0205/nuclio) | OpenVINO | Detector |
+| [Faster RCNN Inception v2](https://github.com/Kotomiya07/cvat-koten/tree/develop/serverless/tensorflow/faster_rcnn_inception_v2_coco/nuclio) | TensorFlow | Detector |
 
 To enable automatic annotation, add the serverless component to your deployment:
 
@@ -246,7 +253,7 @@ For detailed plan limits and feature availability, see [CVAT Online pricing](htt
 
 - **Usage questions:** ask the community on [Discord](https://discord.com/invite/fNR3eXfk6C) or
 Stack Overflow with the `cvat` tag.
-- **Bugs and feature requests:** use [GitHub Issues](https://github.com/cvat-ai/cvat/issues).
+- **Bugs and feature requests:** use [GitHub Issues](https://github.com/Kotomiya07/cvat-koten/issues).
 - **FAQ:** [Installation, upgrades, troubleshooting](https://docs.cvat.ai/docs/faq/).
 
 For dedicated support, SLAs, or advanced deployments, consider [CVAT Enterprise](https://www.cvat.ai/enterprise).
@@ -257,11 +264,11 @@ We welcome all contributions: bug reports, documentation fixes, integrations, an
 
 - If you'd like to contribute to CVAT, please refer to our
   [contribution documentation](https://docs.cvat.ai/docs/contributing/).
-- For bug reports or feature requests, please use the [GitHub Issues](https://github.com/cvat-ai/cvat/issues) tracker.
+- For bug reports or feature requests, please use the [GitHub Issues](https://github.com/Kotomiya07/cvat-koten/issues) tracker.
 
 ## Security
 
-- Please review our [Security Policy](https://github.com/cvat-ai/cvat/security/policy) before reporting vulnerabilities.
+- Please review our [Security Policy](https://github.com/Kotomiya07/cvat-koten/security/policy) before reporting vulnerabilities.
 - For sensitive issues, contact: [secure@cvat.ai](mailto:secure@cvat.ai).
 
 ## License
@@ -287,8 +294,8 @@ For the latest product releases, feature walkthroughs, and all things CVAT see:
 
   <!-- Badges -->
 
-[ci-img]: https://github.com/cvat-ai/cvat/actions/workflows/main.yml/badge.svg?branch=develop
-[ci-url]: https://github.com/cvat-ai/cvat/actions
+[ci-img]: https://github.com/Kotomiya07/cvat-koten/actions/workflows/main.yml/badge.svg?branch=develop
+[ci-url]: https://github.com/Kotomiya07/cvat-koten/actions
 
 [docs-img]: https://img.shields.io/badge/docs-docs.cvat.ai-blue?style=flat-square
 [docs-url]: https://docs.cvat.ai
@@ -296,14 +303,14 @@ For the latest product releases, feature walkthroughs, and all things CVAT see:
 [online-img]: https://img.shields.io/badge/CVAT%20Online-app.cvat.ai-success?style=flat-square
 [online-url]: https://app.cvat.ai
 
-[release-img]: https://img.shields.io/github/v/release/cvat-ai/cvat?style=flat-square
-[release-url]: https://github.com/cvat-ai/cvat/releases
+[release-img]: https://img.shields.io/github/v/release/Kotomiya07/cvat-koten?style=flat-square
+[release-url]: https://github.com/Kotomiya07/cvat-koten/releases
 
-[license-img]: https://img.shields.io/github/license/cvat-ai/cvat?style=flat-square
-[license-url]: https://github.com/cvat-ai/cvat/blob/develop/LICENSE
+[license-img]: https://img.shields.io/github/license/Kotomiya07/cvat-koten?style=flat-square
+[license-url]: https://github.com/Kotomiya07/cvat-koten/blob/develop/LICENSE
 
-[stars-img]: https://img.shields.io/github/stars/cvat-ai/cvat?style=flat-square
-[stars-url]: https://github.com/cvat-ai/cvat/stargazers
+[stars-img]: https://img.shields.io/github/stars/Kotomiya07/cvat-koten?style=flat-square
+[stars-url]: https://github.com/Kotomiya07/cvat-koten/stargazers
 
 [status-img]: https://uptime.betterstack.com/status-badges/v2/monitor/1yl3h.svg
 [status-url]: https://status.cvat.ai

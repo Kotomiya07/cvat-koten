@@ -50,7 +50,7 @@ where you want to deploy your agent, and you should have an API key for authenti
 First of all you need to clone the CVAT repository to get access to Docker Compose files and templates:
 
 ```bash
-git clone git@github.com:cvat-ai/cvat.git
+git clone git@github.com:Kotomiya07/cvat-koten.git
 ```
 
 Then you need to navigate to the `cvat/ai-models/agents_deployment/sam2`

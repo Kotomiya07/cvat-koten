@@ -11,7 +11,7 @@ aliases:
 ### The creation of `settings.py`
 When integrating LDAP login, we need to create an overlay to the default CVAT
 settings located in
-[cvat/settings/production.py](https://github.com/cvat-ai/cvat/blob/develop/cvat/settings/production.py).
+[cvat/settings/production.py](https://github.com/Kotomiya07/cvat-koten/blob/develop/cvat/settings/production.py).
 This overlay is where we will configure Django to connect to the LDAP server.
 
 The main issue with using LDAP is that different LDAP implementations have

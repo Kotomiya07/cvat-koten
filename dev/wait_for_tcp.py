@@ -29,11 +29,25 @@ def wait_for_tcp(host: str, port: int, timeout: float) -> None:
     raise TimeoutError(f"{host}:{port} did not become ready: {last_error}")
 
 
+def _valid_port(value: str) -> int:
+    port = int(value)
+    if not (1 <= port <= 65535):
+        raise argparse.ArgumentTypeError("port must be between 1 and 65535")
+    return port
+
+
+def _positive_timeout(value: str) -> float:
+    timeout = float(value)
+    if timeout <= 0:
+        raise argparse.ArgumentTypeError("timeout must be > 0")
+    return timeout
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("host")
-    parser.add_argument("port", type=int)
-    parser.add_argument("--timeout", type=float, default=120)
+    parser.add_argument("port", type=_valid_port)
+    parser.add_argument("--timeout", type=_positive_timeout, default=120)
     args = parser.parse_args()
 
     try:

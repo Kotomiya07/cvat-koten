@@ -92,7 +92,7 @@ yarn --version # should show 4.x
 - Install CVAT on your local host:
 
   ```bash
-  git clone https://github.com/cvat-ai/cvat
+  git clone https://github.com/Kotomiya07/cvat-koten
   cd cvat && mkdir logs keys
   python3 -m venv .env
   . .env/bin/activate
@@ -286,7 +286,7 @@ cvat_vector:
 ```
 
 In addition, you can completely disable analytics if you don't need it by deleting the following data from
-[launch.json](https://github.com/cvat-ai/cvat/blob/develop/.vscode/launch.json):
+[launch.json](https://github.com/Kotomiya07/cvat-koten/blob/develop/.vscode/launch.json):
 
 ```json
   "DJANGO_LOG_SERVER_HOST": "localhost",
@@ -294,5 +294,5 @@ In addition, you can completely disable analytics if you don't need it by deleti
 ```
 
 Analytics on GitHub:
-[Analytics Components](https://github.com/cvat-ai/cvat/tree/develop/components/analytics)
+[Analytics Components](https://github.com/Kotomiya07/cvat-koten/tree/develop/components/analytics)
 

@@ -1,0 +1,119 @@
+{
+  "header": {
+    "projects": "Projects",
+    "tasks": "Tasks",
+    "jobs": "Jobs",
+    "cloudStorages": "Cloud Storages",
+    "requests": "Requests",
+    "models": "Models",
+    "analytics": "Analytics",
+    "openRepository": "Click to open repository",
+    "openGuide": "Click to open guide"
+  },
+  "userMenu": {
+    "adminPage": "Admin page",
+    "profile": "Profile",
+    "organization": "Organization",
+    "settings": "Settings",
+    "about": "About",
+    "logout": "Logout",
+    "invitations": "Invitations",
+    "create": "Create",
+    "switchOrganization": "Switch organization",
+    "personalWorkspace": "Personal workspace"
+  },
+  "about": {
+    "serverVersion": "Server version:",
+    "uiVersion": "UI version:",
+    "whatsNew": "What's new?",
+    "mitLicense": "MIT License",
+    "findUsOnDiscord": "Find us on Discord"
+  },
+  "login": {
+    "title": "Sign in",
+    "emailOrUsername": "Email or username",
+    "password": "Password",
+    "next": "Next",
+    "forgotPassword": "Forgot password?",
+    "newUser": "New user?",
+    "createAccount": "Create an account",
+    "pleaseSpecifyPassword": "Please specify a password"
+  },
+  "register": {
+    "title": "Create account",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "username": "Username",
+    "password": "Password",
+    "createAccount": "Create account",
+    "pleaseInputPassword": "Please input your password!",
+    "passwordsInconsistent": "The two passwords you entered do not match!",
+    "mustAcceptAgreement": "You must accept {{agreement}} to continue!",
+    "mustAcceptToContinue": "You must accept to continue!"
+  },
+  "emptyList": {
+    "noResultsFound": "No results matched your search...",
+    "noTasksCreated": "No tasks created yet...",
+    "noProjectsCreated": "No projects created yet...",
+    "noJobsCreated": "No jobs created yet...",
+    "noCloudStoragesCreated": "No cloud storages created yet...",
+    "noModelsCreated": "No models created yet...",
+    "getStarted": "To get started with your annotation project",
+    "createNewTask": "create a new task",
+    "createNewProject": "create a new project",
+    "createNewOne": "create a new one",
+    "orTryTo": " or try to "
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "en": "English",
+    "ja": "日本語"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "ok": "OK",
+    "yes": "Yes",
+    "no": "No",
+    "loading": "Loading...",
+    "search": "Search",
+    "submit": "Submit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "reset": "Reset",
+    "apply": "Apply",
+    "update": "Update",
+    "name": "Name",
+    "description": "Description",
+    "status": "Status",
+    "actions": "Actions",
+    "type": "Type",
+    "size": "Size",
+    "date": "Date",
+    "owner": "Owner",
+    "assignee": "Assignee"
+  },
+  "changePassword": {
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password",
+    "pleaseInputCurrentPassword": "Please input your current password!",
+    "pleaseInputNewPassword": "Please input new password!",
+    "pleaseConfirmNewPassword": "Please confirm your new password!",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "changePassword": "Change password"
+  },
+  "shortcuts": {
+    "showShortcuts": "Show shortcuts",
+    "openHideShortcutsList": "Open/hide the list of available shortcuts",
+    "showSettings": "Show settings",
+    "openHideSettingsDialog": "Open/hide settings dialog"
+  }
+}

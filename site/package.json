@@ -13,12 +13,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cvat-ai/cvat.git"
+    "url": "git+https://github.com/Kotomiya07/cvat-koten.git"
   },
   "author": "CVAT.ai",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/cvat-ai/cvat/issues"
+    "url": "https://github.com/Kotomiya07/cvat-koten/issues"
   },
-  "homepage": "https://github.com/cvat-ai/cvat#readme"
+  "homepage": "https://github.com/Kotomiya07/cvat-koten#readme"
 }

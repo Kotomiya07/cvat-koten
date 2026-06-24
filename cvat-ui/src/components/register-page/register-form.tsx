@@ -9,6 +9,7 @@ import Form, { RuleRender, RuleObject } from 'antd/lib/form';
 import Button from 'antd/lib/button';
 import Checkbox from 'antd/lib/checkbox';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { BackArrowIcon } from 'icons';
 
 import { UserAgreement } from 'reducers';
@@ -62,27 +63,29 @@ export const validatePassword: RuleRender = (): RuleObject => ({
     },
 });
 
-export const validateConfirmation: ((firstFieldName: string) => RuleRender) = (
+export const validateConfirmation: ((firstFieldName: string, t: (key: string) => string) => RuleRender) = (
     firstFieldName: string,
+    t: (key: string) => string,
 ): RuleRender => ({ getFieldValue }): RuleObject => ({
     validator(_: RuleObject, value: string): Promise<void> {
         if (value && value !== getFieldValue(firstFieldName)) {
-            return Promise.reject(new Error('Two passwords that you enter is inconsistent!'));
+            return Promise.reject(new Error(t('register.passwordsInconsistent')));
         }
 
         return Promise.resolve();
     },
 });
 
-const validateAgreement: ((userAgreements: UserAgreement[]) => RuleRender) = (
+const validateAgreement: ((userAgreements: UserAgreement[], t: (key: string, params?: any) => string) => RuleRender) = (
     userAgreements: UserAgreement[],
+    t: (key: string, params?: any) => string,
 ): RuleRender => () => ({
     validator(rule: any, value: boolean): Promise<void> {
         const [, name] = rule.field.split(':');
         const [agreement] = userAgreements
             .filter((userAgreement: UserAgreement): boolean => userAgreement.name === name);
         if (agreement.required && !value) {
-            return Promise.reject(new Error(`You must accept ${agreement.urlDisplayText} to continue!`));
+            return Promise.reject(new Error(t('register.mustAcceptAgreement', { agreement: agreement.urlDisplayText })));
         }
 
         return Promise.resolve();
@@ -94,6 +97,7 @@ function RegisterFormComponent(props: Props): JSX.Element {
         fetching, onSubmit, userAgreements, hideLoginLink,
     } = props;
 
+    const { t } = useTranslation();
     const authQuery = useAuthQuery();
     const predefinedEmail = authQuery?.email;
 
@@ -146,7 +150,7 @@ function RegisterFormComponent(props: Props): JSX.Element {
                         >
                             <CVATSigningInput
                                 id='firstName'
-                                placeholder='First name'
+                                placeholder={t('register.firstName')}
                                 autoComplete='given-name'
                                 onReset={() => form.setFieldsValue({ firstName: '' })}
                             />
@@ -160,7 +164,7 @@ function RegisterFormComponent(props: Props): JSX.Element {
                         >
                             <CVATSigningInput
                                 id='lastName'
-                                placeholder='Last name'
+                                placeholder={t('register.lastName')}
                                 autoComplete='family-name'
                                 onReset={() => form.setFieldsValue({ lastName: '' })}
                             />
@@ -175,7 +179,7 @@ function RegisterFormComponent(props: Props): JSX.Element {
                     <CVATSigningInput
                         id='email'
                         autoComplete='email'
-                        placeholder='Email'
+                        placeholder={t('register.email')}
                         disabled={!!predefinedEmail}
                         value={predefinedEmail}
                         onReset={() => form.setFieldsValue({ email: '', username: '' })}
@@ -195,7 +199,7 @@ function RegisterFormComponent(props: Props): JSX.Element {
                 >
                     <CVATSigningInput
                         id='username'
-                        placeholder='Username'
+                        placeholder={t('register.username')}
                         autoComplete='username'
                         onReset={() => form.setFieldsValue({ username: '' })}
                         onChange={() => setUsernameEdited(true)}
@@ -207,14 +211,14 @@ function RegisterFormComponent(props: Props): JSX.Element {
                     rules={[
                         {
                             required: true,
-                            message: 'Please input your password!',
+                            message: t('register.pleaseInputPassword'),
                         }, validatePassword,
                     ]}
                 >
                     <CVATSigningInput
                         type={CVATInputType.PASSWORD}
                         id='password1'
-                        placeholder='Password'
+                        placeholder={t('register.password')}
                         autoComplete='new-password'
                     />
                 </Form.Item>
@@ -228,8 +232,8 @@ function RegisterFormComponent(props: Props): JSX.Element {
                         rules={[
                             {
                                 required: true,
-                                message: 'You must accept to continue!',
-                            }, validateAgreement(userAgreements),
+                                message: t('register.mustAcceptToContinue'),
+                            }, validateAgreement(userAgreements, t),
                         ]}
                     >
                         <Checkbox>
@@ -252,7 +256,7 @@ function RegisterFormComponent(props: Props): JSX.Element {
                             loading={fetching}
                             disabled={fetching}
                         >
-                            Create account
+                            {t('register.createAccount')}
                         </Button>
                     )}
                 </Form.Item>

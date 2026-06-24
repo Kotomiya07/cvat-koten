@@ -80,7 +80,7 @@ see {{< ilink "/docs/contributing/development-environment#cvat-analytics-ports" 
 
 ### Events log structure
 
-[Relational database](https://github.com/cvat-ai/cvat/blob/develop/components/analytics/clickhouse/init.sh)
+Relational database
 schema with the following fields:
 
 | Field      | Description                                                                                      |

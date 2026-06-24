@@ -1,4 +1,4 @@
-# SDK for [Computer Vision Annotation Tool (CVAT)](https://github.com/cvat-ai/cvat)
+# SDK for [Computer Vision Annotation Tool (CVAT)](https://github.com/Kotomiya07/cvat-koten)
 
 This package provides a Python client library for CVAT server. It can be useful for
 workflow automation and writing custom CVAT server clients.

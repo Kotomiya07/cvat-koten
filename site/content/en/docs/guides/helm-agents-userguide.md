@@ -53,7 +53,7 @@ nodes have `nvidia.com/gpu` in `.status.allocatable`.
 Clone the CVAT repository and navigate to the chart directory:
 
 ```bash
-git clone git@github.com:cvat-ai/cvat.git
+git clone git@github.com:Kotomiya07/cvat-koten.git
 cd cvat/ai-models/agents_deployment/helm
 ```
 

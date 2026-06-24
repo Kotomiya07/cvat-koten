@@ -432,7 +432,7 @@ simplest workaround is to disable response parsing using the `_parse_response=Fa
 method argument.
 {{% /alert %}}
 
-You can find many examples of API client usage in REST API tests [here](https://github.com/cvat-ai/cvat/tree/develop/tests/python).
+You can find many examples of API client usage in REST API tests [here](https://github.com/Kotomiya07/cvat-koten/tree/develop/tests/python).
 
 ### Organizations
 
