@@ -28,7 +28,7 @@ If you did, make sure all containers are stopped by `docker compose down`.
   ```
 
 - You have to install `nuctl` command line tool to build and deploy serverless
-  functions. Download [version 1.13.0](https://github.com/nuclio/nuclio/releases/tag/1.13.0).
+  functions. Download [version 1.16.3](https://github.com/nuclio/nuclio/releases/tag/1.16.3).
   It is important that the version you download matches the version in
   [docker-compose.serverless.yml](https://github.com/Kotomiya07/cvat-koten/blob/develop/components/serverless/docker-compose.serverless.yml).
   For example, using wget.

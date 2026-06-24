@@ -99,6 +99,17 @@
     "owner": "オーナー",
     "assignee": "担当者"
   },
+  "changePassword": {
+    "currentPassword": "現在のパスワード",
+    "newPassword": "新しいパスワード",
+    "confirmNewPassword": "新しいパスワード（確認）",
+    "pleaseInputCurrentPassword": "現在のパスワードを入力してください！",
+    "pleaseInputNewPassword": "新しいパスワードを入力してください！",
+    "pleaseConfirmNewPassword": "新しいパスワードを確認してください！",
+    "submit": "送信",
+    "cancel": "キャンセル",
+    "changePassword": "パスワードを変更"
+  },
   "shortcuts": {
     "showShortcuts": "ショートカットを表示",
     "openHideShortcutsList": "利用可能なショートカット一覧を開く/閉じる",

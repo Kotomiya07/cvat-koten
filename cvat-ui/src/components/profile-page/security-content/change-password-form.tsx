@@ -29,14 +29,14 @@ function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element
                 rules={[
                     {
                         required: true,
-                        message: 'Please input your current password!',
+                        message: t('changePassword.pleaseInputCurrentPassword'),
                     },
                 ]}
             >
                 <Input.Password
                     autoComplete='current-password'
                     prefix={<LockOutlined style={{ color: 'rgba(0, 0, 0, 0.25)' }} />}
-                    placeholder='Current password'
+                    placeholder={t('changePassword.currentPassword')}
                 />
             </Form.Item>
 
@@ -46,7 +46,7 @@ function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element
                 rules={[
                     {
                         required: true,
-                        message: 'Please input new password!',
+                        message: t('changePassword.pleaseInputNewPassword'),
                     },
                     validatePassword,
                 ]}
@@ -54,7 +54,7 @@ function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element
                 <Input.Password
                     autoComplete='new-password'
                     prefix={<LockOutlined style={{ color: 'rgba(0, 0, 0, 0.25)' }} />}
-                    placeholder='New password'
+                    placeholder={t('changePassword.newPassword')}
                 />
             </Form.Item>
 
@@ -65,7 +65,7 @@ function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element
                 rules={[
                     {
                         required: true,
-                        message: 'Please confirm your new password!',
+                        message: t('changePassword.pleaseConfirmNewPassword'),
                     },
                     validateConfirmation('newPassword1', t),
                 ]}
@@ -73,7 +73,7 @@ function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element
                 <Input.Password
                     autoComplete='new-password'
                     prefix={<LockOutlined style={{ color: 'rgba(0, 0, 0, 0.25)' }} />}
-                    placeholder='Confirm new password'
+                    placeholder={t('changePassword.confirmNewPassword')}
                 />
             </Form.Item>
 
@@ -83,14 +83,14 @@ function ChangePasswordFormComponent({ onSubmit, onCancel }: Props): JSX.Element
                         className='cvat-change-password-cancel-button'
                         onClick={onCancel}
                     >
-                        Cancel
+                        {t('changePassword.cancel')}
                     </Button>
                     <Button
                         type='primary'
                         htmlType='submit'
                         className='cvat-change-password-form-button'
                     >
-                        Submit
+                        {t('changePassword.submit')}
                     </Button>
                 </Row>
             </Form.Item>

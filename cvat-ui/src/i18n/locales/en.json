@@ -48,7 +48,7 @@
     "password": "Password",
     "createAccount": "Create account",
     "pleaseInputPassword": "Please input your password!",
-    "passwordsInconsistent": "Two passwords that you enter is inconsistent!",
+    "passwordsInconsistent": "The two passwords you entered do not match!",
     "mustAcceptAgreement": "You must accept {{agreement}} to continue!",
     "mustAcceptToContinue": "You must accept to continue!"
   },
@@ -98,6 +98,17 @@
     "date": "Date",
     "owner": "Owner",
     "assignee": "Assignee"
+  },
+  "changePassword": {
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password",
+    "pleaseInputCurrentPassword": "Please input your current password!",
+    "pleaseInputNewPassword": "Please input new password!",
+    "pleaseConfirmNewPassword": "Please confirm your new password!",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "changePassword": "Change password"
   },
   "shortcuts": {
     "showShortcuts": "Show shortcuts",

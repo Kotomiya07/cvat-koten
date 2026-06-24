@@ -18,6 +18,7 @@ i18n
         },
         fallbackLng: 'en',
         supportedLngs: ['en', 'ja'],
+        nonExplicitSupportedLngs: true,
         detection: {
             order: ['localStorage', 'navigator'],
             caches: ['localStorage'],
@@ -25,6 +26,9 @@ i18n
         },
         interpolation: {
             escapeValue: false,
+        },
+        react: {
+            useSuspense: false,
         },
     });
 

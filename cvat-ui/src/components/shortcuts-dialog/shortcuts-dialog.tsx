@@ -6,6 +6,7 @@
 import Modal from 'antd/lib/modal';
 import Table from 'antd/lib/table';
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { connect } from 'react-redux';
 import { getApplicationKeyMap } from 'utils/mousetrap-react';
 import { shortcutsActions } from 'actions/shortcuts-actions';
@@ -41,6 +42,7 @@ function mapDispatchToProps(dispatch: any): DispatchToProps {
 
 function ShortcutsDialog(props: StateToProps & DispatchToProps): JSX.Element | null {
     const { visible, switchShortcutsModalVisible } = props;
+    const { t } = useTranslation();
     const keyMap = getApplicationKeyMap();
 
     const splitToRows = (data: string[]): JSX.Element[] => data.map(

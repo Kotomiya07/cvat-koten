@@ -184,4 +184,4 @@ To get in touch, use one of the following channels:
 | [**Commercial Inquiries**](https://www.cvat.ai/sales)                             | CVAT Online, CVAT Enterprise, Labeling Services | Request a quote for CVAT Enterprise, CVAT Online Team subscription or order our labeling services. |
 | [**General Inquiries**](https://www.cvat.ai/general)                                               | All products and services | Reach out to discuss partnership, co-marketing or investment opportunities with CVAT team. | |
 | [**CVAT Online Customer Support**](https://youtrack.cvat.ai/form/447d9c98-ab4b-466e-bf9d-004f01b22f73) | CVAT Online (Pro and Team plans) | Chat with us about product support, resolve billing questions, or provide feedback. |
-| [**CVAT Community Customer Support**](https://github.com/Kotomiya07/cvat-koten/issues) | CVAT Community    | Report a bug or submit a feature request in out GitHub repository. |
+| [**CVAT Community Customer Support**](https://github.com/Kotomiya07/cvat-koten/issues) | CVAT Community    | Report a bug or submit a feature request in our GitHub repository. |

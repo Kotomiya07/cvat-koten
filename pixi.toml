@@ -55,7 +55,8 @@ sync-all = { depends-on = ["sync-backend", "sync-test", "sync-docs", "sync-cli",
 dev-services-up = { cmd = "/run/current-system/sw/bin/docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build cvat_opa cvat_db cvat_redis_inmem cvat_redis_ondisk cvat_server" }
 dev-services-down = { cmd = "/run/current-system/sw/bin/docker compose -f docker-compose.yml -f docker-compose.dev.yml down" }
 wait-postgres = { depends-on = ["dev-services-up"], cmd = "python dev/wait_for_tcp.py 127.0.0.1 5432 --timeout 120" }
-init-backend = { depends-on = ["wait-postgres"], cmd = "python manage.py migrate && python manage.py migrateredis && python manage.py collectstatic --noinput && python manage.py syncperiodicjobs" }
+wait-redis = { depends-on = ["dev-services-up"], cmd = "python dev/wait_for_tcp.py 127.0.0.1 6379 --timeout 120" }
+init-backend = { depends-on = ["wait-postgres", "wait-redis"], cmd = "python manage.py migrate && python manage.py migrateredis && python manage.py collectstatic --noinput && python manage.py syncperiodicjobs" }
 create-superuser = { depends-on = ["init-backend"], cmd = "python manage.py createsuperuser" }
 
 check-python = { cmd = "python --version && python -m django --version" }

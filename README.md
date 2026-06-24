@@ -303,13 +303,13 @@ For the latest product releases, feature walkthroughs, and all things CVAT see:
 [online-img]: https://img.shields.io/badge/CVAT%20Online-app.cvat.ai-success?style=flat-square
 [online-url]: https://app.cvat.ai
 
-[release-img]: https://img.shields.io/github/v/release/cvat-ai/cvat?style=flat-square
+[release-img]: https://img.shields.io/github/v/release/Kotomiya07/cvat-koten?style=flat-square
 [release-url]: https://github.com/Kotomiya07/cvat-koten/releases
 
-[license-img]: https://img.shields.io/github/license/cvat-ai/cvat?style=flat-square
+[license-img]: https://img.shields.io/github/license/Kotomiya07/cvat-koten?style=flat-square
 [license-url]: https://github.com/Kotomiya07/cvat-koten/blob/develop/LICENSE
 
-[stars-img]: https://img.shields.io/github/stars/cvat-ai/cvat?style=flat-square
+[stars-img]: https://img.shields.io/github/stars/Kotomiya07/cvat-koten?style=flat-square
 [stars-url]: https://github.com/Kotomiya07/cvat-koten/stargazers
 
 [status-img]: https://uptime.betterstack.com/status-badges/v2/monitor/1yl3h.svg
