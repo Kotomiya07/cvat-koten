@@ -36,8 +36,6 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/cyrus-sasl-2.1.28-hac629b4_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/dav1d-1.2.1-hd590300_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/dbus-1.16.2-h24cb091_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/docker-cli-29.6.0-h280c20c_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/docker-compose-5.1.4-hfc2019e_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ffmpeg-8.0.0-gpl_hc3e963e_905.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/fontconfig-2.18.1-h27c8c51_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/freetype-2.14.3-ha770c72_0.conda
@@ -248,8 +246,6 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/cyrus-sasl-2.1.28-h6598af7_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/dav1d-1.2.1-h31becfc_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/dbus-1.16.2-h70963c4_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/docker-cli-29.6.0-h80f16a2_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/docker-compose-5.1.4-h22914b5_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/ffmpeg-8.0.0-gpl_h8d881e6_905.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/fontconfig-2.18.1-hba86a56_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/freetype-2.14.3-h8af1aa0_1.conda
@@ -472,8 +468,6 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/cyrus-sasl-2.1.28-h7cc0300_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/dav1d-1.2.1-h0dc2134_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/dbus-1.16.2-h6e7f9a9_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/docker-cli-29.6.0-ha3d0635_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/docker-compose-5.1.4-h8f25dbe_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/ffmpeg-8.0.0-gpl_hf226373_105.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/fontconfig-2.18.1-h7a4440b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/freetype-2.14.3-h694c41f_1.conda
@@ -642,8 +636,6 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/cyrus-sasl-2.1.28-hb961e35_1.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/dav1d-1.2.1-hb547adb_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/dbus-1.16.2-h3ff7a7c_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/docker-cli-29.6.0-h1a92334_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/docker-compose-5.1.4-h04d1df7_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/ffmpeg-8.0.0-gpl_h93d53e2_105.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/fontconfig-2.18.1-h2b252f5_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/freetype-2.14.3-hce30654_1.conda
@@ -1076,26 +1068,6 @@ packages:
   license: AFL-2.1 OR GPL-2.0-or-later
   size: 447649
   timestamp: 1764536047944
-- conda: https://conda.anaconda.org/conda-forge/linux-64/docker-cli-29.6.0-h280c20c_0.conda
-  sha256: 627827eb341b9959c869306f514fb69c5c547e4d7ad65018cf3b9d950f7a00ae
-  md5: b1ae3d82caf95c23010cf6fd44f86072
-  depends:
-  - __glibc >=2.17,<3.0.a0
-  - __glibc >=2.17
-  - libgcc >=14
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 9381035
-  timestamp: 1781831583093
-- conda: https://conda.anaconda.org/conda-forge/linux-64/docker-compose-5.1.4-hfc2019e_0.conda
-  sha256: 381edb37ad7717e86c07244acc42632ddccb059e050da5532963212ed70bb10d
-  md5: 2c53dbb1615e2302bcf6202a11ce0270
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 9912574
-  timestamp: 1779373059964
 - conda: https://conda.anaconda.org/conda-forge/linux-64/ffmpeg-8.0.0-gpl_hc3e963e_905.conda
   sha256: fe4827510a76dd8bff965789c2e5eca98dd2cde9c96ecdde3491751a66e44ab0
   md5: f715bf1751deb09b6407a67af4b5eec4
@@ -3465,24 +3437,6 @@ packages:
   license: AFL-2.1 OR GPL-2.0-or-later
   size: 480416
   timestamp: 1764536098891
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/docker-cli-29.6.0-h80f16a2_0.conda
-  sha256: b1cbe66571e434bd7225116ca8238d2b327228db91390cf46ba3f53e3d66cbad
-  md5: 6ae81fb71502a00de2a89f7aba8649f6
-  depends:
-  - libgcc >=14
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 8446507
-  timestamp: 1781831602896
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/docker-compose-5.1.4-h22914b5_0.conda
-  sha256: e8b98ac944d95dd44d766557d455abcf56f429a8154810676653f34fba444809
-  md5: f43a897d54714c5eb107eb2666543112
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 8916201
-  timestamp: 1779373076354
 - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/ffmpeg-8.0.0-gpl_h8d881e6_905.conda
   sha256: 4d3ca22b46f8319cbdcc14a15378d0d89520a21a756d338ad5589a343290251f
   md5: 466d482f18378eba3c422dd5ed281691
@@ -5948,30 +5902,6 @@ packages:
   license: AFL-2.1 OR GPL-2.0-or-later
   size: 407670
   timestamp: 1764536068038
-- conda: https://conda.anaconda.org/conda-forge/osx-64/docker-cli-29.6.0-ha3d0635_0.conda
-  sha256: 7e1caff11adf540ee0ccce9b57c0e970cc82468ecf613f95030409e51fd3ad5d
-  md5: 5ccfba1b1b7c1e4499d9b4de3db4e9f3
-  depends:
-  - __osx >=11.0
-  constrains:
-  - __osx >=10.12
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 9399959
-  timestamp: 1781831631604
-- conda: https://conda.anaconda.org/conda-forge/osx-64/docker-compose-5.1.4-h8f25dbe_0.conda
-  sha256: b0c186998d165b14c37104c7e758a9df5792da0130f8612df38cec552584d778
-  md5: 2464971ba33f4a181664f830a08e0a17
-  depends:
-  - __osx >=12.3
-  constrains:
-  - __osx >=10.12
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 9903259
-  timestamp: 1779373118957
 - conda: https://conda.anaconda.org/conda-forge/osx-64/ffmpeg-8.0.0-gpl_hf226373_105.conda
   sha256: a340b1a3ef02592738dc12cf552e4aa687399638ad16ae9530a0ae65295c664b
   md5: dc562d4175d2d8d516e370afedd2d4ef
@@ -7747,26 +7677,6 @@ packages:
   license: AFL-2.1 OR GPL-2.0-or-later
   size: 393811
   timestamp: 1764536084131
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/docker-cli-29.6.0-h1a92334_0.conda
-  sha256: 66ee29d001b8231967caa8e51d6478a0ac898f0973a3b141f264435b8717a0c1
-  md5: 9d14645ec4b349318258a3e7725d64f2
-  depends:
-  - __osx >=11.0
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 8450047
-  timestamp: 1781831686385
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/docker-compose-5.1.4-h04d1df7_0.conda
-  sha256: f674068e73be24ad08bf45ad17ccf5424bb5e52916b7d4d27be40b28d81c70c0
-  md5: 9965911136755ab6e7f0ae2a2457c543
-  depends:
-  - __osx >=12.3
-  license: Apache-2.0
-  license_family: APACHE
-  run_exports: {}
-  size: 8886722
-  timestamp: 1779373193810
 - conda: https://conda.anaconda.org/conda-forge/osx-arm64/ffmpeg-8.0.0-gpl_h93d53e2_105.conda
   sha256: 69f684b9c706278990523cbbc9fd0b406d01065937498299e368670c58f2132f
   md5: c15ed093159e0d48576d05b34bc78001

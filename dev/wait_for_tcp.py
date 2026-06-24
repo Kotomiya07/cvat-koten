@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import socket
+import sys
 import time
 
 
@@ -35,7 +36,11 @@ def main() -> None:
     parser.add_argument("--timeout", type=float, default=120)
     args = parser.parse_args()
 
-    wait_for_tcp(args.host, args.port, args.timeout)
+    try:
+        wait_for_tcp(args.host, args.port, args.timeout)
+    except TimeoutError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
